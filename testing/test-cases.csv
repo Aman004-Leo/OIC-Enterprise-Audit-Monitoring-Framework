@@ -1,0 +1,6 @@
+Test ID,Scenario,Expected,Actual,Evidence status
+AUDIT_TC_001,Single failed record,One matching failure record,Not executed in supplied evidence,Simulated
+AUDIT_TC_002,Multiple failed records,Two separate matching failure records,Not executed in supplied evidence,Simulated
+AUDIT_TC_003,Actual response correctness,Matching integration and available error details,"HTTP 200; mismatched integration and empty failure fields",Observed functional mismatch
+AUDIT_TC_004,No matching records,Empty records or documented no-results outcome,Not supplied,Not tested
+AUDIT_TC_005,Technical fault propagation,Scope logs and rethrows to higher handler,Not supplied,Design only

@@ -1,0 +1,12 @@
+{
+  "records": [
+    {
+      "integrationName": "EmployeeLifecycle_Master",
+      "integrationCode": "EMPLOYEELIFECYCLE_MASTER",
+      "invokedBy": "developer@example.com",
+      "failureDate": "2026-12-08T06:15:32Z",
+      "errorCode": "500",
+      "errorDetails": "ERP REST API invocation failed due to an internal server error"
+    }
+  ]
+}
