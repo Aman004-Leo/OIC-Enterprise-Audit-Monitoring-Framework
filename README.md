@@ -30,7 +30,7 @@ This is a high-level reference architecture, not an exported company integration
 
 ## Documentation status
 
-Integration design and authorized testing evidence will be reviewed separately. Generic API examples and proposed enhancements will be identified as reference designs, not verified implementation details.
+[Integration design and four workflow screenshots](integration-design/README.md) have been added. See [fault handling](fault-handling/README.md) for the observed scope and global handlers. Authorized testing evidence remains pending. Generic API examples and proposed enhancements will be identified as reference designs, not verified implementation details.
 
 A previously reviewed response returned HTTP 200 but did not establish correct integration filtering or populated error details. End-to-end success has not yet been established. Generated illustrations are not execution evidence.
 
